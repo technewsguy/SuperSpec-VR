@@ -1,0 +1,80 @@
+{
+  "default_bindings": [
+    {
+      "controller_type": "knuckles",
+      "binding_url": "bindings_knuckles.json"
+    },
+    {
+      "controller_type": "oculus_touch",
+      "binding_url": "bindings_oculus_touch.json"
+    },
+    {
+      "controller_type": "vive_controller",
+      "binding_url": "bindings_vive_controller.json"
+    }
+  ],
+  "action_sets": [
+    {
+      "name": "/actions/ssvr",
+      "usage": "leftright"
+    }
+  ],
+  "actions": [
+    {
+      "name": "/actions/ssvr/in/stick_l",
+      "type": "vector2"
+    },
+    {
+      "name": "/actions/ssvr/in/stick_r",
+      "type": "vector2"
+    },
+    {
+      "name": "/actions/ssvr/in/stickclick_l",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/ssvr/in/stickclick_r",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/ssvr/in/trigger_l",
+      "type": "vector1"
+    },
+    {
+      "name": "/actions/ssvr/in/trigger_r",
+      "type": "vector1"
+    },
+    {
+      "name": "/actions/ssvr/in/a_l",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/ssvr/in/a_r",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/ssvr/in/b_l",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/ssvr/in/b_r",
+      "type": "boolean"
+    }
+  ],
+  "localization": [
+    {
+      "language_tag": "en_US",
+      "/actions/ssvr": "SuperSpec Rallycross VR",
+      "/actions/ssvr/in/stick_l": "Steer / menus (left stick)",
+      "/actions/ssvr/in/stick_r": "Move the camera: closer/farther, lower/higher (right stick)",
+      "/actions/ssvr/in/stickclick_l": "(unused)",
+      "/actions/ssvr/in/stickclick_r": "Recenter view",
+      "/actions/ssvr/in/trigger_l": "Brake / reverse (LT)",
+      "/actions/ssvr/in/trigger_r": "Accelerate (RT)",
+      "/actions/ssvr/in/a_l": "Switch camera view",
+      "/actions/ssvr/in/a_r": "Accept (A / Cross)",
+      "/actions/ssvr/in/b_l": "Pause (Start / Options)",
+      "/actions/ssvr/in/b_r": "Back (B / Circle)"
+    }
+  ]
+}

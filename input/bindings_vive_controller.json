@@ -1,0 +1,23 @@
+{
+  "controller_type": "vive_controller",
+  "description": "SuperSpec Rallycross VR default: trackpads as sticks, triggers, grips and menu buttons",
+  "name": "SuperSpec Rallycross VR default",
+  "bindings": {
+    "/actions/ssvr": {
+      "sources": [
+        { "path": "/user/hand/left/input/trackpad", "mode": "trackpad",
+          "inputs": { "position": { "output": "/actions/ssvr/in/stick_l" }, "click": { "output": "/actions/ssvr/in/stickclick_l" } } },
+        { "path": "/user/hand/right/input/trackpad", "mode": "trackpad",
+          "inputs": { "position": { "output": "/actions/ssvr/in/stick_r" }, "click": { "output": "/actions/ssvr/in/a_r" } } },
+        { "path": "/user/hand/left/input/trigger", "mode": "trigger",
+          "inputs": { "pull": { "output": "/actions/ssvr/in/trigger_l" } } },
+        { "path": "/user/hand/right/input/trigger", "mode": "trigger",
+          "inputs": { "pull": { "output": "/actions/ssvr/in/trigger_r" } } },
+        { "path": "/user/hand/left/input/grip", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/a_l" } } },
+        { "path": "/user/hand/right/input/grip", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/b_r" } } },
+        { "path": "/user/hand/left/input/application_menu", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/b_l" } } },
+        { "path": "/user/hand/right/input/application_menu", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/b_l" } } }
+      ]
+    }
+  }
+}

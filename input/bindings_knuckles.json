@@ -1,0 +1,23 @@
+{
+  "controller_type": "knuckles",
+  "description": "SuperSpec Rallycross VR default: sticks, triggers, A/B and stick clicks",
+  "name": "SuperSpec Rallycross VR default",
+  "bindings": {
+    "/actions/ssvr": {
+      "sources": [
+        { "path": "/user/hand/left/input/thumbstick", "mode": "joystick",
+          "inputs": { "position": { "output": "/actions/ssvr/in/stick_l" }, "click": { "output": "/actions/ssvr/in/stickclick_l" } } },
+        { "path": "/user/hand/right/input/thumbstick", "mode": "joystick",
+          "inputs": { "position": { "output": "/actions/ssvr/in/stick_r" }, "click": { "output": "/actions/ssvr/in/stickclick_r" } } },
+        { "path": "/user/hand/left/input/trigger", "mode": "trigger",
+          "inputs": { "pull": { "output": "/actions/ssvr/in/trigger_l" } } },
+        { "path": "/user/hand/right/input/trigger", "mode": "trigger",
+          "inputs": { "pull": { "output": "/actions/ssvr/in/trigger_r" } } },
+        { "path": "/user/hand/left/input/a", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/a_l" } } },
+        { "path": "/user/hand/right/input/a", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/a_r" } } },
+        { "path": "/user/hand/left/input/b", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/b_l" } } },
+        { "path": "/user/hand/right/input/b", "mode": "button", "inputs": { "click": { "output": "/actions/ssvr/in/b_r" } } }
+      ]
+    }
+  }
+}
